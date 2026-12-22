@@ -1,0 +1,268 @@
+{
+  "experiment": "E4",
+  "n_cells": 14,
+  "n_survive_bh": 12,
+  "n_survive_holm": 12,
+  "cells": [
+    {
+      "dataset": "dbpedia",
+      "encoder": "SBERT",
+      "resolution": "l1",
+      "k": 9,
+      "tree_ami": 0.4779,
+      "flat_ami": 0.4984,
+      "delta": -0.0206,
+      "ci": [
+        -0.0254,
+        -0.016
+      ],
+      "raw_p": 0.0,
+      "p_bh": 0.0,
+      "p_holm": 0.0,
+      "survives_bh_05": true,
+      "survives_holm_05": true
+    },
+    {
+      "dataset": "dbpedia",
+      "encoder": "SBERT",
+      "resolution": "l2",
+      "k": 70,
+      "tree_ami": 0.6179,
+      "flat_ami": 0.597,
+      "delta": 0.0208,
+      "ci": [
+        0.0175,
+        0.0233
+      ],
+      "raw_p": 0.0,
+      "p_bh": 0.0,
+      "p_holm": 0.0,
+      "survives_bh_05": true,
+      "survives_holm_05": true
+    },
+    {
+      "dataset": "dbpedia",
+      "encoder": "SBERT",
+      "resolution": "l3",
+      "k": 219,
+      "tree_ami": 0.6505,
+      "flat_ami": 0.6465,
+      "delta": 0.004,
+      "ci": [
+        0.0016,
+        0.0062
+      ],
+      "raw_p": 0.002,
+      "p_bh": 0.0025,
+      "p_holm": 0.008,
+      "survives_bh_05": true,
+      "survives_holm_05": true
+    },
+    {
+      "dataset": "dbpedia",
+      "encoder": "LaBSE",
+      "resolution": "l1",
+      "k": 9,
+      "tree_ami": 0.3776,
+      "flat_ami": 0.3525,
+      "delta": 0.0251,
+      "ci": [
+        0.0203,
+        0.0298
+      ],
+      "raw_p": 0.0,
+      "p_bh": 0.0,
+      "p_holm": 0.0,
+      "survives_bh_05": true,
+      "survives_holm_05": true
+    },
+    {
+      "dataset": "dbpedia",
+      "encoder": "LaBSE",
+      "resolution": "l2",
+      "k": 70,
+      "tree_ami": 0.5283,
+      "flat_ami": 0.5225,
+      "delta": 0.0058,
+      "ci": [
+        0.0032,
+        0.0085
+      ],
+      "raw_p": 0.0,
+      "p_bh": 0.0,
+      "p_holm": 0.0,
+      "survives_bh_05": true,
+      "survives_holm_05": true
+    },
+    {
+      "dataset": "dbpedia",
+      "encoder": "LaBSE",
+      "resolution": "l3",
+      "k": 219,
+      "tree_ami": 0.5195,
+      "flat_ami": 0.5159,
+      "delta": 0.0036,
+      "ci": [
+        0.0008,
+        0.0054
+      ],
+      "raw_p": 0.008,
+      "p_bh": 0.0093,
+      "p_holm": 0.024,
+      "survives_bh_05": true,
+      "survives_holm_05": true
+    },
+    {
+      "dataset": "wos",
+      "encoder": "SBERT",
+      "resolution": "domain",
+      "k": 7,
+      "tree_ami": 0.4231,
+      "flat_ami": 0.4355,
+      "delta": -0.0124,
+      "ci": [
+        -0.0171,
+        -0.008
+      ],
+      "raw_p": 0.0,
+      "p_bh": 0.0,
+      "p_holm": 0.0,
+      "survives_bh_05": true,
+      "survives_holm_05": true
+    },
+    {
+      "dataset": "wos",
+      "encoder": "SBERT",
+      "resolution": "area",
+      "k": 141,
+      "tree_ami": 0.4881,
+      "flat_ami": 0.4887,
+      "delta": -0.0007,
+      "ci": [
+        -0.0033,
+        0.0013
+      ],
+      "raw_p": 0.432,
+      "p_bh": 0.4652,
+      "p_holm": 0.864,
+      "survives_bh_05": false,
+      "survives_holm_05": false
+    },
+    {
+      "dataset": "wos",
+      "encoder": "LaBSE",
+      "resolution": "domain",
+      "k": 7,
+      "tree_ami": 0.3395,
+      "flat_ami": 0.3664,
+      "delta": -0.027,
+      "ci": [
+        -0.0312,
+        -0.0227
+      ],
+      "raw_p": 0.0,
+      "p_bh": 0.0,
+      "p_holm": 0.0,
+      "survives_bh_05": true,
+      "survives_holm_05": true
+    },
+    {
+      "dataset": "wos",
+      "encoder": "LaBSE",
+      "resolution": "area",
+      "k": 141,
+      "tree_ami": 0.3118,
+      "flat_ami": 0.3161,
+      "delta": -0.0043,
+      "ci": [
+        -0.0066,
+        -0.0019
+      ],
+      "raw_p": 0.0,
+      "p_bh": 0.0,
+      "p_holm": 0.0,
+      "survives_bh_05": true,
+      "survives_holm_05": true
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "SBERT",
+      "resolution": "parent",
+      "k": 7,
+      "tree_ami": 0.5578,
+      "flat_ami": 0.4869,
+      "delta": 0.0709,
+      "ci": [
+        0.0628,
+        0.0792
+      ],
+      "raw_p": 0.0,
+      "p_bh": 0.0,
+      "p_holm": 0.0,
+      "survives_bh_05": true,
+      "survives_holm_05": true
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "SBERT",
+      "resolution": "leaf",
+      "k": 20,
+      "tree_ami": 0.5382,
+      "flat_ami": 0.5382,
+      "delta": -0.0,
+      "ci": [
+        -0.0052,
+        0.0055
+      ],
+      "raw_p": 0.988,
+      "p_bh": 0.988,
+      "p_holm": 0.988,
+      "survives_bh_05": false,
+      "survives_holm_05": false
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "LaBSE",
+      "resolution": "parent",
+      "k": 7,
+      "tree_ami": 0.32,
+      "flat_ami": 0.3025,
+      "delta": 0.0175,
+      "ci": [
+        0.0111,
+        0.0243
+      ],
+      "raw_p": 0.0,
+      "p_bh": 0.0,
+      "p_holm": 0.0,
+      "survives_bh_05": true,
+      "survives_holm_05": true
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "LaBSE",
+      "resolution": "leaf",
+      "k": 20,
+      "tree_ami": 0.3462,
+      "flat_ami": 0.3576,
+      "delta": -0.0114,
+      "ci": [
+        -0.0167,
+        -0.006
+      ],
+      "raw_p": 0.0,
+      "p_bh": 0.0,
+      "p_holm": 0.0,
+      "survives_bh_05": true,
+      "survives_holm_05": true
+    }
+  ],
+  "_meta": {
+    "seed": 42,
+    "fast": false,
+    "npair": 40000,
+    "nboot": 1000,
+    "null": 100,
+    "written_utc": "2026-12-18T20:25:22Z"
+  }
+}

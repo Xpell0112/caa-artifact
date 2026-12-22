@@ -1,0 +1,17 @@
+{
+  "experiment": "phase0",
+  "done": true,
+  "outputs": [
+    "phase0/baseline_stamp.json",
+    "phase0/repro_a1_a3.json",
+    "phase0/oddities.json"
+  ],
+  "_meta": {
+    "seed": 42,
+    "fast": false,
+    "npair": 40000,
+    "nboot": 1000,
+    "null": 100,
+    "written_utc": "2026-12-18T18:15:12Z"
+  }
+}

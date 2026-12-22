@@ -1,0 +1,7 @@
+dataset,encoder,rho,CI_low,CI_high,CI_excludes_0,null_mean,null_sd,z
+dbpedia,SBERT,0.2733,0.2579,0.2844,True,0.0059,0.0084,32.0
+dbpedia,LaBSE,0.1909,0.1762,0.2021,True,0.0062,0.0101,18.3
+wos,SBERT,0.3059,0.2957,0.3153,True,0.0061,0.0078,38.2
+wos,LaBSE,0.2659,0.2595,0.2793,True,0.0041,0.0056,46.6
+20ng,SBERT,0.3400,0.3358,0.3622,True,0.0062,0.0075,44.3
+20ng,LaBSE,0.2255,0.2139,0.2419,True,0.0045,0.0067,32.9

@@ -1,0 +1,18 @@
+{
+  "experiment": "E9",
+  "tree": "dbpedia_SBERT_Zw",
+  "p_trunc": 18,
+  "majority_level1_purity_at_cut": {
+    "9": 0.823,
+    "18": 0.837,
+    "30": 0.845
+  },
+  "_meta": {
+    "seed": 42,
+    "fast": false,
+    "npair": 40000,
+    "nboot": 1000,
+    "null": 100,
+    "written_utc": "2026-12-18T20:36:50Z"
+  }
+}

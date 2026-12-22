@@ -1,0 +1,85 @@
+{
+  "experiment": "E2",
+  "cells": [
+    {
+      "dataset": "dbpedia",
+      "encoder": "SBERT",
+      "rho_neural": 0.2733,
+      "rho_tfidf": 0.1953,
+      "delta_neural_minus_tfidf": 0.078,
+      "delta_ci": [
+        0.0579,
+        0.0897
+      ],
+      "indistinguishable": false
+    },
+    {
+      "dataset": "dbpedia",
+      "encoder": "LaBSE",
+      "rho_neural": 0.1909,
+      "rho_tfidf": 0.1953,
+      "delta_neural_minus_tfidf": -0.0045,
+      "delta_ci": [
+        -0.0248,
+        0.0061
+      ],
+      "indistinguishable": true
+    },
+    {
+      "dataset": "wos",
+      "encoder": "SBERT",
+      "rho_neural": 0.3059,
+      "rho_tfidf": 0.1145,
+      "delta_neural_minus_tfidf": 0.1914,
+      "delta_ci": [
+        0.1737,
+        0.2039
+      ],
+      "indistinguishable": false
+    },
+    {
+      "dataset": "wos",
+      "encoder": "LaBSE",
+      "rho_neural": 0.2659,
+      "rho_tfidf": 0.1145,
+      "delta_neural_minus_tfidf": 0.1514,
+      "delta_ci": [
+        0.1386,
+        0.1674
+      ],
+      "indistinguishable": false
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "SBERT",
+      "rho_neural": 0.34,
+      "rho_tfidf": 0.0184,
+      "delta_neural_minus_tfidf": 0.3216,
+      "delta_ci": [
+        0.3089,
+        0.3437
+      ],
+      "indistinguishable": false
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "LaBSE",
+      "rho_neural": 0.2255,
+      "rho_tfidf": 0.0184,
+      "delta_neural_minus_tfidf": 0.2071,
+      "delta_ci": [
+        0.1903,
+        0.2235
+      ],
+      "indistinguishable": false
+    }
+  ],
+  "_meta": {
+    "seed": 42,
+    "fast": false,
+    "npair": 40000,
+    "nboot": 1000,
+    "null": 100,
+    "written_utc": "2026-12-18T18:37:57Z"
+  }
+}

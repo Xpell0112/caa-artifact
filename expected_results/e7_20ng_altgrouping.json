@@ -1,0 +1,87 @@
+{
+  "experiment": "E7",
+  "alt_map": {
+    "comp.graphics": "comp",
+    "comp.os.ms-windows.misc": "comp",
+    "comp.sys.ibm.pc.hardware": "comp",
+    "comp.sys.mac.hardware": "comp",
+    "comp.windows.x": "comp",
+    "rec.autos": "rec",
+    "rec.motorcycles": "rec",
+    "rec.sport.baseball": "rec",
+    "rec.sport.hockey": "rec",
+    "sci.crypt": "sci",
+    "sci.electronics": "sci",
+    "sci.med": "sci",
+    "sci.space": "sci",
+    "misc.forsale": "forsale",
+    "talk.politics.guns": "politics",
+    "talk.politics.mideast": "politics",
+    "talk.politics.misc": "politics",
+    "alt.atheism": "religion",
+    "soc.religion.christian": "religion",
+    "talk.religion.misc": "religion"
+  },
+  "cells": [
+    {
+      "encoder": "SBERT",
+      "grouping": "prefix(7)",
+      "n_coarse": 7,
+      "rho": 0.34,
+      "ci": [
+        0.3355,
+        0.3639
+      ],
+      "ci_excludes_0": true,
+      "coarse_tree_ami": 0.5578,
+      "coarse_flat_ami": 0.4869
+    },
+    {
+      "encoder": "SBERT",
+      "grouping": "alt-religion(6)",
+      "n_coarse": 6,
+      "rho": 0.3455,
+      "ci": [
+        0.3387,
+        0.3674
+      ],
+      "ci_excludes_0": true,
+      "coarse_tree_ami": 0.5552,
+      "coarse_flat_ami": 0.4698
+    },
+    {
+      "encoder": "LaBSE",
+      "grouping": "prefix(7)",
+      "n_coarse": 7,
+      "rho": 0.2255,
+      "ci": [
+        0.2163,
+        0.2427
+      ],
+      "ci_excludes_0": true,
+      "coarse_tree_ami": 0.32,
+      "coarse_flat_ami": 0.3025
+    },
+    {
+      "encoder": "LaBSE",
+      "grouping": "alt-religion(6)",
+      "n_coarse": 6,
+      "rho": 0.2269,
+      "ci": [
+        0.2178,
+        0.2434
+      ],
+      "ci_excludes_0": true,
+      "coarse_tree_ami": 0.3152,
+      "coarse_flat_ami": 0.3245
+    }
+  ],
+  "_meta": {
+    "seed": 42,
+    "fast": false,
+    "npair": 40000,
+    "nboot": 1000,
+    "null": 100,
+    "written_utc": "2026-12-18T20:36:46Z"
+  }
+}

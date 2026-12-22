@@ -1,0 +1,1 @@
+placeholder so the empty outputs/ directory is tracked by git; run_all.py writes json/, tex/, figs/, logs/, phase0/ here

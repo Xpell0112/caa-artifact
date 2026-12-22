@@ -1,0 +1,288 @@
+{
+  "experiment": "E6",
+  "linkages": [
+    "ward_weighted",
+    "average",
+    "complete"
+  ],
+  "cells": [
+    {
+      "dataset": "dbpedia",
+      "encoder": "SBERT",
+      "linkage": "ward_weighted",
+      "rho": 0.2733,
+      "ci": [
+        0.2579,
+        0.284
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 1.9381,
+      "flat_cost": 1.928,
+      "pct_worse": 0.53,
+      "size_weighted": true
+    },
+    {
+      "dataset": "dbpedia",
+      "encoder": "SBERT",
+      "linkage": "average",
+      "rho": 0.2368,
+      "ci": [
+        0.2219,
+        0.2492
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 2.0883,
+      "flat_cost": 1.928,
+      "pct_worse": 8.32,
+      "size_weighted": true
+    },
+    {
+      "dataset": "dbpedia",
+      "encoder": "SBERT",
+      "linkage": "complete",
+      "rho": 0.2632,
+      "ci": [
+        0.2482,
+        0.2745
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 2.0985,
+      "flat_cost": 1.928,
+      "pct_worse": 8.85,
+      "size_weighted": false
+    },
+    {
+      "dataset": "dbpedia",
+      "encoder": "LaBSE",
+      "linkage": "ward_weighted",
+      "rho": 0.1909,
+      "ci": [
+        0.1747,
+        0.2007
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 2.6539,
+      "flat_cost": 2.6459,
+      "pct_worse": 0.3,
+      "size_weighted": true
+    },
+    {
+      "dataset": "dbpedia",
+      "encoder": "LaBSE",
+      "linkage": "average",
+      "rho": 0.2622,
+      "ci": [
+        0.2437,
+        0.2691
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 2.7538,
+      "flat_cost": 2.6459,
+      "pct_worse": 4.08,
+      "size_weighted": true
+    },
+    {
+      "dataset": "dbpedia",
+      "encoder": "LaBSE",
+      "linkage": "complete",
+      "rho": 0.2253,
+      "ci": [
+        0.2106,
+        0.2348
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 2.7606,
+      "flat_cost": 2.6459,
+      "pct_worse": 4.34,
+      "size_weighted": false
+    },
+    {
+      "dataset": "wos",
+      "encoder": "SBERT",
+      "linkage": "ward_weighted",
+      "rho": 0.3059,
+      "ci": [
+        0.295,
+        0.3149
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 1.9504,
+      "flat_cost": 1.9393,
+      "pct_worse": 0.57,
+      "size_weighted": true
+    },
+    {
+      "dataset": "wos",
+      "encoder": "SBERT",
+      "linkage": "average",
+      "rho": 0.2895,
+      "ci": [
+        0.2753,
+        0.2958
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 1.9863,
+      "flat_cost": 1.9393,
+      "pct_worse": 2.42,
+      "size_weighted": true
+    },
+    {
+      "dataset": "wos",
+      "encoder": "SBERT",
+      "linkage": "complete",
+      "rho": 0.246,
+      "ci": [
+        0.2335,
+        0.2554
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 1.9611,
+      "flat_cost": 1.9393,
+      "pct_worse": 1.12,
+      "size_weighted": false
+    },
+    {
+      "dataset": "wos",
+      "encoder": "LaBSE",
+      "linkage": "ward_weighted",
+      "rho": 0.2659,
+      "ci": [
+        0.2591,
+        0.2799
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 2.5235,
+      "flat_cost": 2.4991,
+      "pct_worse": 0.98,
+      "size_weighted": true
+    },
+    {
+      "dataset": "wos",
+      "encoder": "LaBSE",
+      "linkage": "average",
+      "rho": 0.2799,
+      "ci": [
+        0.2726,
+        0.2932
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 2.5108,
+      "flat_cost": 2.4991,
+      "pct_worse": 0.47,
+      "size_weighted": true
+    },
+    {
+      "dataset": "wos",
+      "encoder": "LaBSE",
+      "linkage": "complete",
+      "rho": 0.2439,
+      "ci": [
+        0.2388,
+        0.2584
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 2.5067,
+      "flat_cost": 2.4971,
+      "pct_worse": 0.38,
+      "size_weighted": false
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "SBERT",
+      "linkage": "ward_weighted",
+      "rho": 0.34,
+      "ci": [
+        0.3366,
+        0.363
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 1.4767,
+      "flat_cost": 1.3616,
+      "pct_worse": 8.45,
+      "size_weighted": true
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "SBERT",
+      "linkage": "average",
+      "rho": 0.3138,
+      "ci": [
+        0.3112,
+        0.3366
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 1.3849,
+      "flat_cost": 1.3616,
+      "pct_worse": 1.71,
+      "size_weighted": true
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "SBERT",
+      "linkage": "complete",
+      "rho": 0.3346,
+      "ci": [
+        0.33,
+        0.3573
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 1.5803,
+      "flat_cost": 1.3616,
+      "pct_worse": 16.06,
+      "size_weighted": false
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "LaBSE",
+      "linkage": "ward_weighted",
+      "rho": 0.2255,
+      "ci": [
+        0.2164,
+        0.2422
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 2.086,
+      "flat_cost": 2.0936,
+      "pct_worse": -0.36,
+      "size_weighted": true
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "LaBSE",
+      "linkage": "average",
+      "rho": 0.2077,
+      "ci": [
+        0.2025,
+        0.2294
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 2.0408,
+      "flat_cost": 2.0936,
+      "pct_worse": -2.52,
+      "size_weighted": true
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "LaBSE",
+      "linkage": "complete",
+      "rho": 0.1516,
+      "ci": [
+        0.1383,
+        0.1649
+      ],
+      "ci_excludes_0": true,
+      "ward_cost": 2.1869,
+      "flat_cost": 2.0809,
+      "pct_worse": 5.09,
+      "size_weighted": false
+    }
+  ],
+  "_meta": {
+    "seed": 42,
+    "fast": false,
+    "npair": 40000,
+    "nboot": 1000,
+    "null": 100,
+    "written_utc": "2026-12-18T20:35:07Z"
+  }
+}

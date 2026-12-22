@@ -1,0 +1,7 @@
+dataset,encoder,k_fine,ward_cost,flat_cost,difference,pct_worse
+dbpedia,SBERT,219,1.9381,1.928,0.0101,0.5
+dbpedia,LaBSE,219,2.6539,2.6459,0.0081,0.3
+wos,SBERT,141,1.9504,1.9393,0.0111,0.6
+wos,LaBSE,141,2.5235,2.4991,0.0244,1.0
+20ng,SBERT,20,1.4767,1.3616,0.1151,8.5
+20ng,LaBSE,20,2.086,2.0936,-0.0076,-0.4

@@ -1,0 +1,204 @@
+{
+  "experiment": "E1",
+  "neural": [
+    {
+      "dataset": "dbpedia",
+      "encoder": "SBERT",
+      "n_items": 29774,
+      "n_test_items": 8932,
+      "n_test_pairs": 39993,
+      "spearman_cos_vs_gold": -0.2693,
+      "spearman_tree_vs_gold": 0.3653,
+      "spearman_strongpred_vs_gold": 0.5207,
+      "spearman_simplepred_vs_gold": 0.2766,
+      "partial_tree_given_cos": 0.2728,
+      "partial_tree_given_cos_ci": [
+        0.2502,
+        0.2898
+      ],
+      "partial_tree_given_strong": 0.1463,
+      "partial_tree_given_strong_ci": [
+        0.1303,
+        0.1682
+      ],
+      "partial_tree_given_simple": 0.2715,
+      "partial_tree_given_simple_ci": [
+        0.2507,
+        0.2908
+      ],
+      "strong_ci_excludes_0": true,
+      "dR2_coph_over_strong": 0.0003,
+      "dR2_coph_over_cos": 0.0262
+    },
+    {
+      "dataset": "dbpedia",
+      "encoder": "LaBSE",
+      "n_items": 29774,
+      "n_test_items": 8932,
+      "n_test_pairs": 39993,
+      "spearman_cos_vs_gold": -0.2327,
+      "spearman_tree_vs_gold": 0.2557,
+      "spearman_strongpred_vs_gold": 0.4418,
+      "spearman_simplepred_vs_gold": 0.2372,
+      "partial_tree_given_cos": 0.1769,
+      "partial_tree_given_cos_ci": [
+        0.1665,
+        0.2053
+      ],
+      "partial_tree_given_strong": 0.0885,
+      "partial_tree_given_strong_ci": [
+        0.0801,
+        0.1174
+      ],
+      "partial_tree_given_simple": 0.1778,
+      "partial_tree_given_simple_ci": [
+        0.1678,
+        0.2068
+      ],
+      "strong_ci_excludes_0": true,
+      "dR2_coph_over_strong": 0.0006,
+      "dR2_coph_over_cos": 0.0194
+    },
+    {
+      "dataset": "wos",
+      "encoder": "SBERT",
+      "n_items": 30000,
+      "n_test_items": 9000,
+      "n_test_pairs": 39994,
+      "spearman_cos_vs_gold": -0.3208,
+      "spearman_tree_vs_gold": 0.4164,
+      "spearman_strongpred_vs_gold": 0.4684,
+      "spearman_simplepred_vs_gold": 0.3208,
+      "partial_tree_given_cos": 0.3084,
+      "partial_tree_given_cos_ci": [
+        0.2964,
+        0.3196
+      ],
+      "partial_tree_given_strong": 0.0997,
+      "partial_tree_given_strong_ci": [
+        0.0874,
+        0.1162
+      ],
+      "partial_tree_given_simple": 0.3084,
+      "partial_tree_given_simple_ci": [
+        0.2964,
+        0.3196
+      ],
+      "strong_ci_excludes_0": true
+    },
+    {
+      "dataset": "wos",
+      "encoder": "LaBSE",
+      "n_items": 30000,
+      "n_test_items": 9000,
+      "n_test_pairs": 39994,
+      "spearman_cos_vs_gold": -0.2904,
+      "spearman_tree_vs_gold": 0.367,
+      "spearman_strongpred_vs_gold": 0.4206,
+      "spearman_simplepred_vs_gold": 0.2903,
+      "partial_tree_given_cos": 0.2719,
+      "partial_tree_given_cos_ci": [
+        0.2661,
+        0.2913
+      ],
+      "partial_tree_given_strong": 0.0947,
+      "partial_tree_given_strong_ci": [
+        0.0929,
+        0.1216
+      ],
+      "partial_tree_given_simple": 0.272,
+      "partial_tree_given_simple_ci": [
+        0.2662,
+        0.2914
+      ],
+      "strong_ci_excludes_0": true
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "SBERT",
+      "n_items": 15000,
+      "n_test_items": 4500,
+      "n_test_pairs": 39991,
+      "spearman_cos_vs_gold": -0.2904,
+      "spearman_tree_vs_gold": 0.4136,
+      "spearman_strongpred_vs_gold": 0.4475,
+      "spearman_simplepred_vs_gold": 0.2889,
+      "partial_tree_given_cos": 0.3396,
+      "partial_tree_given_cos_ci": [
+        0.3259,
+        0.3677
+      ],
+      "partial_tree_given_strong": 0.2205,
+      "partial_tree_given_strong_ci": [
+        0.2058,
+        0.2475
+      ],
+      "partial_tree_given_simple": 0.3404,
+      "partial_tree_given_simple_ci": [
+        0.3271,
+        0.3684
+      ],
+      "strong_ci_excludes_0": true
+    },
+    {
+      "dataset": "20ng",
+      "encoder": "LaBSE",
+      "n_items": 15000,
+      "n_test_items": 4500,
+      "n_test_pairs": 39991,
+      "spearman_cos_vs_gold": -0.2542,
+      "spearman_tree_vs_gold": 0.2847,
+      "spearman_strongpred_vs_gold": 0.3352,
+      "spearman_simplepred_vs_gold": 0.2541,
+      "partial_tree_given_cos": 0.2195,
+      "partial_tree_given_cos_ci": [
+        0.2051,
+        0.242
+      ],
+      "partial_tree_given_strong": 0.1385,
+      "partial_tree_given_strong_ci": [
+        0.1207,
+        0.1599
+      ],
+      "partial_tree_given_simple": 0.2195,
+      "partial_tree_given_simple_ci": [
+        0.2052,
+        0.242
+      ],
+      "strong_ci_excludes_0": true
+    }
+  ],
+  "tfidf": [
+    {
+      "dataset": "dbpedia",
+      "representation": "TF-IDF",
+      "n_items": 29774,
+      "partial_tfidftree_given_cos": 0.1958,
+      "partial_tfidftree_given_strong": 0.0828
+    },
+    {
+      "dataset": "wos",
+      "representation": "TF-IDF",
+      "n_items": 30000,
+      "partial_tfidftree_given_cos": 0.1228,
+      "partial_tfidftree_given_strong": 0.0448
+    },
+    {
+      "dataset": "20ng",
+      "representation": "TF-IDF",
+      "n_items": 15000,
+      "partial_tfidftree_given_cos": 0.019,
+      "partial_tfidftree_given_strong": 0.0096
+    }
+  ],
+  "model": "HistGBM(max_iter=300,lr=0.08); simple=LinearReg(cos,cos^2,l2,cos*l2)",
+  "split": "document-blocked, test_frac=0.3, train_pairs=80000, test_pairs=40000",
+  "_meta": {
+    "seed": 42,
+    "fast": false,
+    "npair": 40000,
+    "nboot": 1000,
+    "null": 100,
+    "written_utc": "2026-12-18T18:30:25Z"
+  }
+}

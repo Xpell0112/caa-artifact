@@ -1,0 +1,13 @@
+# Exact versions used to produce the reported numbers (Python 3.11.9).
+# Newer patch releases generally work, but k-means tie-breaking and BLAS behaviour can
+# shift flat-baseline costs at the 3rd-4th decimal across major versions; pin for an exact match.
+numpy==2.2.6
+scipy==1.14.1
+scikit-learn==1.8.0
+pandas==2.3.3
+matplotlib==3.10.8
+
+# Optional: only needed to build the TF-IDF control tree for Web of Science (E2 / E1 TF-IDF arm /
+# tfidf_refit), which streams the raw abstracts from the Hugging Face Hub. DBpedia and 20 Newsgroups
+# ship their text samples in data/texts/, so everything else runs fully offline without this.
+# datasets==3.2.0
